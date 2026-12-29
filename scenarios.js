@@ -1,5 +1,5 @@
 /**
- * Real Survival Math Web v1.0.0 — Interactive Physics Lab, Unit Engine & UI Controller
+ * Real Survival Math Web v1.0.1 — Interactive Physics Lab, Unit Engine & UI Controller
  * Pure client-side JavaScript (zero external runtime dependencies).
  */
 (() => {
@@ -42,7 +42,7 @@
     }
   ];
 
-  let unitSystem = "metric"; // "metric" | "imperial"
+  let unitSystem = "imperial"; // "imperial" | "metric"
 
   const $ = (id) => document.getElementById(id);
 
@@ -644,12 +644,12 @@
     initContactSection();
     loadArchiveManifest();
 
-    let savedUnit = "metric";
+    let savedUnit = "imperial";
     try {
       const stored = localStorage.getItem("rsm_unit_system");
       if (stored === "imperial" || stored === "metric") savedUnit = stored;
     } catch (_) {
-      // Default to metric
+      // Default to imperial
     }
     setUnitSystem(savedUnit);
   });

@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "engine": "Real Survival Math Python 2x-AA Vector Telemetry (anim_v3)",
   "featured": [
     {
@@ -17,7 +17,7 @@
       "src": "assets/bp_ep07_water_ledger.webp",
       "episode_code": "EP07",
       "episode_label": "EP07 · 60-Day Zero-Pressure Hydration Audit",
-      "title": "60-DAY CLOSED-SYSTEM HYDRATION BUDGET (LITERS)",
+      "title": "60-DAY ISOLATED-DWELLING HYDRATION BUDGET",
       "source_note": "REF: WHO ORAL REHYDRATION FORMULATION // AWWA BACKFLOW ISOLATION",
       "width": 1920,
       "height": 1080

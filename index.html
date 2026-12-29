@@ -1325,10 +1325,10 @@
       </a>
 
       <div class="unit-toggle" role="group" aria-label="Global Measurement Unit System">
-        <button type="button" class="unit-btn" id="btn-unit-imperial" data-unit-select="imperial" aria-pressed="false">
+        <button type="button" class="unit-btn" id="btn-unit-imperial" data-unit-select="imperial" aria-pressed="true">
           IMPERIAL (°F · ft² · gal)
         </button>
-        <button type="button" class="unit-btn" id="btn-unit-metric" data-unit-select="metric" aria-pressed="true">
+        <button type="button" class="unit-btn" id="btn-unit-metric" data-unit-select="metric" aria-pressed="false">
           METRIC (°C · m² · L)
         </button>
       </div>
@@ -1374,6 +1374,7 @@
           <div class="hero-actions">
             <a href="#scenarios-lab" class="btn btn-primary">Explore Scenarios Lab</a>
             <a href="#engineering-methodology" class="btn btn-secondary">Engineering Methodology</a>
+            <a href="https://www.youtube.com/@realsurvivalmath" target="_blank" rel="noopener" class="btn btn-secondary">YouTube Channel (@realsurvivalmath)</a>
           </div>
         </div>
       </div>
@@ -1417,7 +1418,7 @@
                   Steady-state fenestration heat load, upstairs-to-basement ceiling conduction, and concrete slab thermal buffering during a multi-day extreme heat-dome blackout.
                 </p>
               </div>
-              <div id="sc1-verdict" class="verdict-badge verdict-critical" aria-live="polite">CRITICAL // UNSHIELDED</div>
+              <div id="sc1-verdict" class="verdict-badge verdict-safe" aria-live="polite">SAFE // 640 W DRIFT</div>
             </div>
 
             <div class="scenario-grid">
@@ -1684,10 +1685,10 @@
                 <span class="scenario-ep-badge">EP07 · 60-DAY WATER AUDIT</span>
                 <h3>Scenario 03 — Zero-Pressure Hydration, Back-Siphon &amp; WHO ORS Balance</h3>
                 <p class="scenario-sub">
-                  Closed-system municipal depressurization ledger auditing water-heater back-siphon losses against 60-day human + canine minimum hydration floors and WHO reduced-osmolarity electrolyte ratios.
+                  Isolated-dwelling municipal depressurization ledger auditing water-heater back-siphon losses against 60-day human + canine minimum hydration floors and WHO reduced-osmolarity electrolyte ratios.
                 </p>
               </div>
-              <div id="sc3-verdict" class="verdict-badge verdict-safe" aria-live="polite">SAFE // +63 L RESERVE</div>
+              <div id="sc3-verdict" class="verdict-badge verdict-safe" aria-live="polite">SAFE // +17 gal RESERVE</div>
             </div>
 
             <div class="scenario-grid">
@@ -1743,7 +1744,7 @@
 
                 <div class="control-group">
                   <div class="control-label-row">
-                    <label for="sc3-aux">Bathtub, Jerrycans, Pipe Drain &amp; Canned Reserve</label>
+                    <label for="sc3-aux">Bathtub, Jerrycans, Potable Supply-Line Drain &amp; Canned Reserve</label>
                     <span id="sc3-aux-val" class="control-val">135 L</span>
                   </div>
                   <input type="range" id="sc3-aux" min="0" max="300" step="5" value="135">
@@ -1780,14 +1781,14 @@
                     <div class="metric-sub" id="sc3-out-autonomy">75.0 days total autonomy</div>
                   </div>
                   <div class="metric-tile">
-                    <div class="metric-k">WHO ORS Batch (Human Only)</div>
+                    <div class="metric-k">WHO ~245 mOsm/L Reference</div>
                     <div class="metric-v" id="sc3-out-ors">0.5 tsp NaCl + 6 tsp sugar</div>
                     <div class="metric-sub" id="sc3-out-ors-sub">Per 1.0 L human sweat-replacement water</div>
                   </div>
                 </div>
 
                 <div class="note-callout">
-                  <strong>WHO Oral Rehydration Boundary:</strong> Mix <span class="mono">0.5 level tsp table salt (NaCl, ~2.6 g) + 6 level tsp sugar (~18–25 g) per 1.0 L</span> clean water strictly for <strong>human</strong> sweat-electrolyte replacement (~245 mOsm/L sodium-glucose co-transport). Serve <strong>strictly plain, unsalted water</strong> to dogs.
+                  <strong>Hydration &amp; Osmolarity Model Scope:</strong> Inventory counts strictly potable domestic supply lines and the isolated water heater tank (never closed-loop hydronic radiator/heating circuits). In EP07's human sweat-replacement ledger, the WHO ~245 mOsm/L reference corresponds to <span class="mono">~0.5 level tsp NaCl (~2.6 g) + 6 level tsp sugar (~18–20 g) per 1.0 L</span> potable water, while canine hydration is modeled strictly as plain, unsalted water.
                 </div>
 
                 <div class="formula-box" id="sc3-formula">
@@ -1809,7 +1810,7 @@
                   type="button"
                   class="zoomable-trigger"
                   data-lightbox-src="assets/bp_ep07_water_ledger.webp"
-                  data-lightbox-title="EP07 // 60-DAY CLOSED-SYSTEM HYDRATION BUDGET (LITERS)"
+                  data-lightbox-title="EP07 // 60-DAY ISOLATED-DWELLING HYDRATION BUDGET"
                   data-lightbox-ref="REF: WHO ORAL REHYDRATION FORMULATION // AWWA BACKFLOW ISOLATION"
                   aria-label="Enlarge EP07 60-Day Water Ledger blueprint"
                 >
@@ -1869,7 +1870,7 @@
             <span class="step-num">STAGE 02 // PRIMARY LITERATURE</span>
             <h3>Primary Literature &amp; Standards Verification</h3>
             <p>
-              Constants, exposure ceilings, and rate coefficients are audited directly against ASHRAE Fundamentals, NIOSH IDLH tables, WHO clinical formulations, IMO SOLAS, and peer-reviewed studies (Sherwood &amp; Huber, Stull, PSU Heatbench).
+              Constants, exposure ceilings, and rate coefficients are audited directly against ASHRAE Fundamentals, NIOSH IDLH tables, WHO hydration standards, IMO SOLAS, and peer-reviewed studies (Sherwood &amp; Huber, Stull, PSU Heatbench).
             </p>
             <span class="step-code-tag">ASHRAE · NIOSH · WHO · NIST</span>
           </div>
@@ -2029,7 +2030,7 @@
           <div class="section-tag">PARTNERSHIPS, PRESS &amp; PEER REVIEW</div>
           <h2>Business &amp; Sponsorships</h2>
           <p>
-            For STEM brand sponsorships, engineering tool integrations, media inquiries, or technical literature feedback, reach our team directly by email or submit a structured brief below.
+            For brand sponsorships, consumer tech &amp; off-grid hardware integrations, cybersecurity &amp; digital privacy partnerships, STEM platforms, or media inquiries, contact our commercial desk directly or submit a brief below.
           </p>
         </div>
 
@@ -2037,7 +2038,7 @@
           <div class="rsm-card has-stripe accent-orange contact-info-card">
             <h3 style="margin: 0 0 8px; font-size: 1.18rem;">Direct Commercial Desk</h3>
             <p style="margin: 0; color: var(--text-muted); font-size: 0.92rem;">
-              Sponsor integrations are limited to technically credible STEM platforms, measurement hardware, educational institutions, and engineering-grade products.
+              We partner with credible brands across portable power &amp; hardware, software, VPN &amp; digital privacy services, and STEM education for custom 60–90s mid-roll integrations. (Note: We do not accept gambling, speculative crypto, or unverified medical/supplement promotions.)
             </p>
 
             <div class="email-copy-box">
@@ -2049,13 +2050,23 @@
 
             <div class="hud-specs-row" style="grid-template-columns: 1fr; margin-bottom: 0; margin-top: 16px;">
               <div class="hud-spec-pill">
-                <span class="hud-spec-k">AUDIENCE PROFILE</span>
-                <span class="hud-spec-v">STEM Professionals · Engineers · Physics Enthusiasts</span>
+                <span class="hud-spec-k">INTEGRATION FORMAT</span>
+                <span class="hud-spec-v">60–90s Host-Narrated Mid-Roll (16–35 min Long-Form)</span>
+              </div>
+              <div class="hud-spec-pill green">
+                <span class="hud-spec-k">PRIMARY AUDIENCE &amp; GEOS</span>
+                <span class="hud-spec-v">English-Language · US / UK / CA / EU · Tech &amp; STEM</span>
               </div>
               <div class="hud-spec-pill orange">
                 <span class="hud-spec-k">RESPONSE WINDOW</span>
-                <span class="hud-spec-v">1–2 Business Days (CET / Norway)</span>
+                <span class="hud-spec-v">1–2 Business Days (CET)</span>
               </div>
+            </div>
+
+            <div style="margin-top: 16px;">
+              <a href="https://www.youtube.com/@realsurvivalmath" target="_blank" rel="noopener" class="btn btn-secondary" style="width: 100%; font-size: 0.86rem; padding: 10px 16px;">
+                YouTube Channel (@realsurvivalmath)
+              </a>
             </div>
           </div>
 
@@ -2063,7 +2074,7 @@
             <form id="contact-form" novalidate>
               <div class="form-row">
                 <label for="cf-name">Name / Organization</label>
-                <input type="text" id="cf-name" name="name" class="hud-input" required maxlength="120" autocomplete="name" placeholder="e.g., Nordic Instrumentation AS">
+                <input type="text" id="cf-name" name="name" class="hud-input" required maxlength="120" autocomplete="name" placeholder="e.g., Brand / Agency Name">
               </div>
 
               <div class="form-row">
@@ -2074,7 +2085,7 @@
               <div class="form-row">
                 <label for="cf-category">Inquiry Type</label>
                 <select id="cf-category" name="category" class="hud-select" required>
-                  <option value="Sponsorship">Sponsorship</option>
+                  <option value="Sponsorship">Sponsorship / Brand Integration</option>
                   <option value="Media & Press">Media &amp; Press</option>
                   <option value="STEM Feedback">STEM Feedback</option>
                 </select>
@@ -2134,6 +2145,6 @@
     </div>
   </div>
 
-  <script src="scenarios.js?v=1.0.0" defer></script>
+  <script src="scenarios.js?v=1.0.1" defer></script>
 </body>
 </html>
