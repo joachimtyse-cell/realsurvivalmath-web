@@ -1,0 +1,52 @@
+{
+  "version": "1.0.0",
+  "engine": "Real Survival Math Python 2x-AA Vector Telemetry (anim_v3)",
+  "featured": [
+    {
+      "id": "bp_ep07_solar_shield",
+      "src": "assets/bp_ep07_solar_shield.webp",
+      "episode_code": "EP07",
+      "episode_label": "EP07 · 130°F Heat-Dome Grid Collapse",
+      "title": "BASEMENT CEILING HEAT LEAK & 20-TON CONCRETE SLAB SINK",
+      "source_note": "REF: ASHRAE FUNDAMENTALS // STEADY-STATE CONDUCTION & FENESTRATION SHGC",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "bp_ep07_water_ledger",
+      "src": "assets/bp_ep07_water_ledger.webp",
+      "episode_code": "EP07",
+      "episode_label": "EP07 · 60-Day Zero-Pressure Hydration Audit",
+      "title": "60-DAY CLOSED-SYSTEM HYDRATION BUDGET (LITERS)",
+      "source_note": "REF: WHO ORAL REHYDRATION FORMULATION // AWWA BACKFLOW ISOLATION",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "archive": [
+    {
+      "id": "bp_archive_01",
+      "src": "assets/bp_archive_01.webp",
+      "episode_code": "EP08",
+      "episode_label": "EP08 · Survival Myths Under Physics Audit",
+      "title": "GAS DENSITY AT 20°C, 1 ATM (GRAMS / M3)",
+      "header": "MYTH 04 // GAS DENSITY & 50 M3 MIXING // CO: 1,165 G/M3 VS AIR: 1,200 G/M3 // ZERO BUOYANT ESCAPE",
+      "callout": "BUOYANCY DELTA: -35 g/m3",
+      "source_note": "REF: NIST FLUID PROPERTIES (CO 1.165 KG/M3 @ 20°C) · NIOSH IDLH = 1,200 PPM",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "bp_archive_02",
+      "src": "assets/bp_archive_02.webp",
+      "episode_code": "EP08",
+      "episode_label": "EP08 · Survival Myths Under Physics Audit",
+      "title": "HORIZONTAL FORCE AT DOOR PANEL (NEWTONS)",
+      "header": "MYTH 06 // DOOR BARRICADE FORCE BALANCE // 60 KG SOFA (μ = 0.30) VS 15-BODY CRUSH // 25:1 OVERLOAD",
+      "callout": "UNRESISTED SURGE: -4323 N",
+      "source_note": "REF: ASCE 7 CROWD CRUSH LOADS · AWC NDS WOOD FASTENER WITHDRAWAL",
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}
